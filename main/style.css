@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* Basic Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Logo Section */
+.logo {
+  text-align: center;
+  padding: 20px;
+  background-color: #f1f8ff;
+}
+
+.logo img {
+  max-width: 150px;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  background-color: #007bff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 0 15px;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #0056b3;
+  border-radius: 5px;
+}
+
+/* Image Slider Section */
+.slider {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+  width: 500%;
+}
+
+.slides img {
+  width: 20%;
+  border-radius: 10px;
+  display: block;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+/* Dots for slider */
+.dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 5px;
+  background-color: #d3d3d3;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.active-dot {
+  background-color: #007bff;
+}
+
+/* Dashboard Section */
+.dashboard {
+  width: 100%;
+  background-color: rgba(173, 216, 230, 0.6);
+  border-radius: 20px;
+  margin: 50px 0;
+  padding: 50px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dashboard-content .details {
+  display: flex;
+  margin-bottom: 50px;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 25vw;
+}
+
+.profile img {
+  margin: 20px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+}
+
+.profile h1 {
+  font-size: 20px;
+}
+
+.details h2 {
+  margin-top: 40px;
+}
+
+.details p {
+  margin: 5px 0;
+}
+
+/* Table for Patient History */
+.patient-history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.patient-history th,
+.patient-history td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.patient-history th {
+  background-color: #007bff;
+  color: white;
+}
+
+.patient-history tr:nth-child(even) {
+  background-color: #e6f7ff;
+}
+
+.patient-history tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.patient-history tr:hover {
+  background-color: #ddd;
+}
+
+/* Doctor Cards Section (Cleaned) */
+.card-slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin: 40px auto;
+}
+
+.card-slides {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+.card-outer {
+  min-width: 100%; /* ensures only ONE card is visible */
+  display: flex;
+  justify-content: center; /* center inner card */
+  align-items: center;
+}
+
+.card {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 50%;
+  height: 50vh;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.card-content p {
+  margin: 0;
+  color: #555;
+}
+
+.prev-card,
+.next-card {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev-card {
+  left: 10px;
+}
+
+.next-card {
+  right: 10px;
+}
+
+/* Dots */
+.dots-card {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot-card {
+  height: 15px;
+  width: 15px;
+  margin: 0 5px;
+  background-color: #d3d3d3;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.active-dot-card {
+  background-color: #007bff;
+}
+
+/* Doctor cards */
+
+/* Footer */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer #container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50vw;
+}
+
+.footer-links,
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 20vh;
+}
+
+.footer-links {
+  align-items: start;
+}
+.footer-social {
+  align-items: center;
+}
+
+.footer-links a,
+.footer-social a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 10px 10px;
+}
+
+.footer-social a img {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+  }
+  .footer-links,
+  .footer-social {
+    align-items: center;
+  }
+}
+#voiceBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  font-size: 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
+}
+
+#voiceBtn:hover {
+  transform: scale(1.15);
+}
+
+#voiceBtn:active {
+  transform: scale(1);
+}
+/* Listening Animation */
+.listening {
+  background: #ff3b30 !important;
+  animation: pulse 1.3s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.6);
+  }
+  50% {
+    transform: scale(1.15);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 1);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.6);
+  }
+}

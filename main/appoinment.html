@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Assistance</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <h1>Voice-Based Doctor Finder 🩺🎙️</h1>
+
+    <div class="status-box">
+        <p id="para">Say a doctor category or name...</p>
+    </div>
+
+    <div class="layout">
+
+        <!-- Left Section: Categories + List -->
+        <div class="box">
+            <h2>Doctor Categories</h2>
+            <ul class="category-list">
+                <li>Orthopedic Surgeon</li>
+                <li>Cardiologist</li>
+                <li>General Physician</li>
+                <li>Gynecologist</li>
+            </ul>
+
+            <h3>Available Doctors</h3>
+            <pre id="doctorList" class="doctor-list"></pre>
+        </div>
+
+        <!-- Right Section: Selected Doctor Details -->
+        <div class="box">
+            <h2>Doctor Information</h2>
+            <p id="doctorInfo" class="doctor-info">No doctor selected yet.</p>
+
+            <button onclick="handleAppointmentBooking()" class="book-btn">Book Appointment</button>
+        </div>
+    </div>
+
+    <!-- Floating Voice Button -->
+    <div id="voiceIndicator" onclick="toggleMic()">🎤</div>
+
+
+    <script src="/main/bookCommands.js"></script>
+</body>
+
+</html>

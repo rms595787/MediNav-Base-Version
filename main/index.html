@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Website with Image Slider and Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#card-slider">Departments</a>
+        <a href="/main/appoinment.html">Book an Appointment</a>
+        <a href="#dashboard">Report</a>
+        <a href="#about">Contact Us</a>
+        <a href="#about">About Us</a>
+    </div>
+
+    <!-- Image Slider Section -->
+    <div class="slider">
+        <div class="slides">
+            <img src="../assets/images/img1.jpg" alt="Slide 1">
+            <img src="../assets/images/img2.jpg" alt="Slide 2">
+            <img src="../assets/images/img3.jpg" alt="Slide 3">
+            <img src="../assets/images/img4.jpg" alt="Slide 4">
+            <img src="../assets/images/img5.jpg" alt="Slide 5">
+        </div>
+
+        <!-- Navigation Arrows -->
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+    </div>
+
+    <!-- Dots for Image Navigation -->
+    <div class="dots">
+        <span class="dot" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard" class="dashboard">
+        <h1>Dashboard</h1>
+        <div class="dashboard-content">
+
+            <!-- Details Section -->
+            <div class="details">
+                <!-- Profile Section -->
+                <div>
+
+                    <h2>User Details</h2>
+                    <p><strong>Name:</strong> Christine</p>
+                    <p><strong>Mobile No.:</strong> 9999xxxx</p>
+                    <p><strong>Email id:</strong> christine@gmail.com</p>
+                </div>
+                <div class="profile">
+                    <img title="Christine" src="../assets/patient images/p1.jpeg" alt="User Image">
+                    <h1>Christine</h1>
+                </div>
+            </div>
+            <div id="report">
+                <h2>Patient History</h2>
+                <table class="patient-history">
+                    <thead>
+                        <tr>
+                            <th>S. No.</th>
+                            <th>Doctor Name</th>
+                            <th>Disease</th>
+                            <th>Prescription</th>
+                            <th>Bill</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Dr. Smith</td>
+                            <td>Flu</td>
+                            <td>Paracetamol</td>
+                            <td>$50</td>
+                            <td>2023-05-12</td>
+                            <td>10:00 AM</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Dr. Johnson</td>
+                            <td>High Blood Pressure</td>
+                            <td>Lisinopril</td>
+                            <td>$75</td>
+                            <td>2023-06-25</td>
+                            <td>02:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Dr. Brown</td>
+                            <td>Diabetes</td>
+                            <td>Metformin</td>
+                            <td>$60</td>
+                            <td>2023-08-09</td>
+                            <td>11:30 AM</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Dr. Taylor</td>
+                            <td>Back Pain</td>
+                            <td>Ibuprofen</td>
+                            <td>$40</td>
+                            <td>2023-09-15</td>
+                            <td>01:00 PM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card Slider Section -->
+    <div id="card-slider" class="card-slider">
+        <div class="card-slides">
+            <div class="card-outer">
+                <div class="card">
+                    <img src="../assets/doctor/img1.avif" alt="Doctor 1">
+                    <div class="card-content">
+                        <h3>Dr. Alice Johnson</h3>
+                        <p>Orthopedic Surgeon</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card-outer">
+                <div class="card">
+                    <img src="../assets/doctor/img2.avif" alt="Doctor 2">
+                    <div class="card-content">
+                        <h3>Dr. Bob Smith</h3>
+                        <p>Pediatrician</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card-outer">
+                <div class="card">
+                    <img src="../assets/doctor/img3.jpeg" alt="Doctor 3">
+                    <div class="card-content">
+                        <h3>Dr. Carol Davis</h3>
+                        <p>Gynecologist</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card-outer">
+                <div class="card">
+                    <img src="../assets/doctor/img4.jpeg" alt="Doctor 4">
+                    <div class="card-content">
+                        <h3>Dr. Dan Wilson</h3>
+                        <p>Neurologist</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card-outer">
+                <div class="card">
+                    <img src="../assets/doctor/img5.jpeg" alt="Doctor 5">
+                    <div class="card-content">
+                        <h3>Dr. Eva Martinez</h3>
+                        <p>Dermatologist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <span class="prev-card" onclick="changeCard(-1)">&#10094;</span>
+        <span class="next-card" onclick="changeCard(1)">&#10095;</span>
+        <div class="dots-card">
+            <span class="dot-card" onclick="currentCard(0)"></span>
+            <span class="dot-card" onclick="currentCard(1)"></span>
+            <span class="dot-card" onclick="currentCard(2)"></span>
+            <span class="dot-card" onclick="currentCard(3)"></span>
+            <span class="dot-card" onclick="currentCard(4)"></span>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer id="about" class="footer">
+        <div id="container">
+            <div class="footer-links">
+                <a href="#">Home</a>
+                <a href="#card-slider">Departments</a>
+                <a href="/main/appoinment.html">Appointment</a>
+                <a href="#dashboard">Report</a>
+                <a href="#about">Contact Us</a>
+                <a href="#about">About Us</a>
+            </div>
+
+            <div class="footer-social">
+                <a href="mailto:info@example.com">
+                    <img src="/assets/icons/mail-icon.svg" alt="Email">
+                    <p>info@example.com</p>
+                </a>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank">
+                    <img src="/assets/icons/linkedin-icon.svg" alt="LinkedIn">
+                    <p>Linkein</p>
+                </a>
+                <a href="tel:+1234567890">
+                    <img src="/assets/icons/contact-icon.svg" alt="Phone">
+                    <p>tel:+1234567890</p>
+                </a>
+                <a href="https://www.facebook.com/your-profile" target="_blank">
+                    <img src="/assets/icons/facebook-icon.svg" alt="Facebook">
+                    <p>Facebook</p>
+                </a>
+                <a href="https://twitter.com/your-profile" target="_blank">
+                    <img src="/assets/icons/twitter-icon.svg" alt="Twitter">
+                    <p>Twitter</p>
+                </a>
+                <a href="https://www.instagram.com/your-profile" target="_blank">
+                    <img src="/assets/icons/instagram-svgrepo-com.svg" alt="Instagram">
+
+                    <p>Instagram</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-copy">
+            <p>&copy; 2024 Your Hospital Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- voice button -->
+    <div id="voiceBtn" onclick="toggleVoice()">🎤</div>
+
+    <!-- <script src="script.js"></script> -->
+    <script src="slider.js"></script>
+    <script src="voice.js"></script>
+</body>
+
+</html>

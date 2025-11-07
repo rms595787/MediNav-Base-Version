@@ -1,0 +1,136 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f8fc;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #0066cc;
+}
+
+.layout {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.category-list li {
+  margin: 6px 0;
+  padding: 4px 6px;
+  border-left: 3px solid #007bff;
+}
+
+.doctor-list {
+  background: #eef4ff;
+  padding: 10px;
+  border-radius: 6px;
+  height: 130px;
+  overflow-y: auto;
+  white-space: pre-line;
+}
+
+.doctor-info {
+  background: #fff6db;
+  padding: 12px;
+  border-radius: 8px;
+  min-height: 80px;
+}
+
+.book-btn {
+  margin-top: 12px;
+  padding: 10px 18px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.book-btn:hover {
+  background: #005fcc;
+}
+
+.status-box {
+  display: inline-block;
+  background: #e7f5ff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Voice button animation */
+#voiceIndicator {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background: #ff4d4d;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+#voiceIndicator:hover {
+  transform: scale(1.15);
+}
+
+#voiceIndicator:active {
+  tranform: scale(1);
+}
+
+/* ✅ Listening animation (fast pulse) */
+.listening {
+  animation: listenPulse 1s infinite ease-in-out;
+}
+
+@keyframes listenPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 25px rgba(255, 77, 77, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 77, 0);
+  }
+}
+
+/* ✅ Speaking animation (slow pulse) */
+.speaking {
+  animation: speakPulse 2s infinite ease-in-out;
+}
+
+@keyframes speakPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(77, 150, 255, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 25px rgba(77, 150, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(77, 150, 255, 0);
+  }
+}

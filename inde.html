@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VocalHealth - Be Healthy with Your Voice</title>
+</head>
+<body>
+    <h1>Welcome to VocalHealth</h1>
+    <button onclick="startVoiceRecognition()">Start Voice Navigation</button>
+    <p id="voice-result">Say a command to navigate: "Book an appointment", "View prescriptions", or "Show reports".</p>
+
+    <script>
+        function speak(text) {
+            const speech = new SpeechSynthesisUtterance(text);
+            speech.lang = 'en-US';
+            window.speechSynthesis.speak(speech);
+        }
+
+        function startVoiceRecognition() {
+            if ('SpeechRecognition' in window || 'webkitSpeechRecognition' in window) {
+                const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+                recognition.lang = 'en-US';
+
+                recognition.onstart = () => {
+                    speak('Listening for your command...');
+                    document.getElementById('voice-result').innerText = 'Listening...';
+                };
+
+                recognition.onresult = (event) => {
+                    const transcript = event.results[0][0].transcript.toLowerCase();
+                    document.getElementById('voice-result').innerText = 'You said: ' + transcript;
+                    handleCommand(transcript);
+                };
+
+                recognition.start();
+            }
+        }
+
+        function handleCommand(command) {
+            if (command.includes('book an appointment')) {
+                window.location.href = '/appointment'; // Redirect to appointment booking
+                speak('Navigating to appointment booking');
+            } else if (command.includes('view prescriptions')) {
+                window.location.href = '/prescriptions'; // Redirect to prescriptions
+                speak('Navigating to your prescriptions');
+            } else if (command.includes('show reports')) {
+                window.location.href = '/reports'; // Redirect to reports
+                speak('Navigating to your medical reports');
+            } else {
+                speak('Sorry, I did not understand that command');
+            }
+        }
+    </script>
+</body>
+</html>
